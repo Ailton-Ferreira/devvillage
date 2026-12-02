@@ -1,0 +1,9 @@
+services:
+  devvillage:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+      - BOTS=on
+    restart: unless-stopped
